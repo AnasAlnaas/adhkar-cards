@@ -1,0 +1,18 @@
+{
+  "name": "بطاقات الأذكار",
+  "short_name": "بطاقات الأذكار",
+  "description": "لعبة بطاقات تفاعلية في الأذكار للصفوف والحلقات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#061A1B",
+  "theme_color": "#061A1B",
+  "categories": ["education", "games"],
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
