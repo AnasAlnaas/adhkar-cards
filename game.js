@@ -26,6 +26,7 @@ const TOPICS = [
   {k:"sabah",  label:"الصباح والمساء"},
   {k:"nawm",   label:"النوم والاستيقاظ"},
   {k:"salah",  label:"أذكار الصلاة"},
+  {k:"dhikr",  label:"أذكار المواضع"},
   {k:"mawadi", label:"أدعية المواضع"},
   {k:"fadl",   label:"فضل الذكر"}
 ];
