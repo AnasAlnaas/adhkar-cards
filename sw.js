@@ -3,7 +3,7 @@
    السياسة: ملفات الموقع «الشبكة أولاً» حتى يظهر أي تحديث فور رفعه،
             والذاكرة احتياطٌ عند الانقطاع. الخطوط «الذاكرة أولاً».
    =========================================================== */
-const CACHE = 'adhkar-cards-v1';
+const CACHE = 'adhkar-cards-v2';
 const SHELL = [
   '/', '/index.html', '/game.js', '/questions.js',
   '/favicon.svg', '/manifest.webmanifest', '/og.png'
